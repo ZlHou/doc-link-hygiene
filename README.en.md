@@ -6,7 +6,7 @@
   <a href="README.md">中文</a> | English
 </p>
 
-<h1 align="center">Doc Link Hygiene (v1.0.0)</h1>
+<h1 align="center">Doc Link Hygiene (v1.0.1)</h1>
 
 <p align="center">
   <a href="https://www.npmjs.com/package/doc-link-hygiene"><img src="https://img.shields.io/npm/v/doc-link-hygiene?style=flat-square&color=0969da" alt="npm version" height="20" /></a>

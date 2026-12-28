@@ -1,6 +1,6 @@
 {
   "name": "doc-link-hygiene",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "文档一致性与死链体检（Doc Link Hygiene）：零依赖、文件系统优先的只读文档体检插件与跨平台 Agent Skill，检测跨清单版本漂移、死链、图片超限与双语 README 不同步，兼容 DSH、OpenClaw、Claude Code、Codex、Antigravity (agy) 与 OpenCode。",
   "license": "MIT",
   "keywords": [

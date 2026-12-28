@@ -2,10 +2,10 @@
 name: doc-link-hygiene
 description: 文档一致性与死链体检（Doc Link Hygiene）：零依赖、文件系统优先的只读文档体检规范，检测跨清单版本号漂移、本地相对路径与标题锚点死链、图片缺失与体积超限（含 DSH 256 KiB icon 限制）、双语 README 不同步及 Markdown 格式陷阱，兼容 DSH、OpenClaw、Claude Code、Codex、Antigravity (agy) 与 OpenCode。
 metadata:
-  version: "1.0.0"
+  version: "1.0.1"
 ---
 
-# 文档一致性与死链体检（Doc Link Hygiene v1.0.0）
+# 文档一致性与死链体检（Doc Link Hygiene v1.0.1）
 
 在 AI 辅助开发、文档更新、文件迁移与版本发布全过程中，**默认只读、离线优先、零依赖**地守护文档与清单一致性，防止“改了代码/版本号/路径，忘了同步文档与链接”。
 

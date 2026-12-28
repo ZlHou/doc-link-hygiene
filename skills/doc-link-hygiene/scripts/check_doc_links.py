@@ -29,7 +29,7 @@ import urllib.request
 from pathlib import Path, PurePosixPath
 from typing import Any
 
-VERSION = "1.0.0"
+VERSION = "1.0.1"
 
 SKIP_DIRS = {
     ".git",
