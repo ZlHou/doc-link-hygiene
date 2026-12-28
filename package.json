@@ -1,0 +1,74 @@
+{
+  "name": "doc-link-hygiene",
+  "version": "1.0.0",
+  "description": "文档一致性与死链体检（Doc Link Hygiene）：零依赖、文件系统优先的只读文档体检插件与跨平台 Agent Skill，检测跨清单版本漂移、死链、图片超限与双语 README 不同步，兼容 DSH、OpenClaw、Claude Code、Codex、Antigravity (agy) 与 OpenCode。",
+  "type": "module",
+  "main": "./lib/index.js",
+  "icon": "./skills/doc-link-hygiene/assets/icon-readme.png",
+  "scripts": {
+    "build": "node scripts/build_skill_bundle.mjs",
+    "check:bundle": "node scripts/build_skill_bundle.mjs --check",
+    "test": "python3 -m unittest discover -s tests -v"
+  },
+  "exports": {
+    ".": "./lib/index.js",
+    "./openclaw": "./lib/openclaw.js",
+    "./openclaw.plugin.json": "./openclaw.plugin.json",
+    "./cordis.patch.yml": "./cordis.patch.yml",
+    "./package.json": "./package.json"
+  },
+  "files": [
+    "lib/index.js",
+    "lib/openclaw.js",
+    "lib/skill-content.js",
+    "cordis.patch.yml",
+    "openclaw.plugin.json",
+    "skills",
+    ".claude-plugin",
+    "README.md",
+    "README.en.md",
+    "LICENSE"
+  ],
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    }
+  },
+  "openclaw": {
+    "extensions": [
+      "./lib/openclaw.js"
+    ],
+    "compat": {
+      "pluginApi": ">=2026.3.24-beta.2",
+      "minGatewayVersion": "2026.3.24-beta.2"
+    },
+    "build": {
+      "openclawVersion": "2026.12.22"
+    }
+  },
+  "keywords": [
+    "dsh-plugin",
+    "deepseek-harness",
+    "openclaw",
+    "openclaw-plugin",
+    "claude-code",
+    "codex",
+    "opencode",
+    "antigravity",
+    "doc-hygiene",
+    "link-checker",
+    "markdown"
+  ],
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/ZlHou/doc-link-hygiene.git"
+  },
+  "homepage": "https://github.com/ZlHou/doc-link-hygiene#readme",
+  "bugs": {
+    "url": "https://github.com/ZlHou/doc-link-hygiene/issues"
+  },
+  "publishConfig": {
+    "access": "public"
+  }
+}

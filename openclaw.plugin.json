@@ -1,0 +1,13 @@
+{
+  "id": "doc-link-hygiene",
+  "name": "Doc Link Hygiene",
+  "description": "文档一致性与死链体检（Doc Link Hygiene）：跨清单版本号一致性、本地相对路径与锚点死链、图片体积上限、双语 README 同步与 Markdown 格式检查。",
+  "skills": [
+    "./skills"
+  ],
+  "configSchema": {
+    "type": "object",
+    "additionalProperties": false,
+    "properties": {}
+  }
+}

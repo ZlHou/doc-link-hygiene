@@ -1,0 +1,15 @@
+{
+  "testedVersions": [
+    "0.2.3-alpha.4",
+    "0.3.0-rc.4",
+    "0.4.0-alpha.3",
+    "0.4.0-rc.1"
+  ],
+  "totalCount": 4,
+  "passedCount": 4,
+  "failedCount": 0,
+  "latest": "0.4.0-rc.1",
+  "next": "0.4.0-rc.1",
+  "alpha": "0.4.0-alpha.3",
+  "lastChecked": "2026-12-28T07:25:55.502Z"
+}
