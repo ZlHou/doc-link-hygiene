@@ -16,6 +16,7 @@
   <img src="https://img.shields.io/badge/dependencies-0-1a7f37?style=flat-square" alt="zero dependencies" height="20" />
   <img src="https://img.shields.io/badge/DSH-4%2F4%20versions-0969da?style=flat-square" alt="DSH compatibility" height="20" />
   <img src="https://img.shields.io/badge/platform-Windows%20%7C%20macOS%20%7C%20Linux-57606a?style=flat-square" alt="supported platforms" height="20" />
+  <a href="https://dsh-plugin.org/plugins/zlhou/doc-link-hygiene"><img src="https://dsh-plugin.org/badges/listed.svg" alt="Listed on dsh-plugin.org" height="20" /></a>
 </p>
 
 A zero-dependency, filesystem-first, **read-only documentation consistency and dead-link checker** plugin / Agent Skill (works with or without Git). Catches cross-manifest version drift, broken local links and heading anchors, missing or oversized images (including the DSH `256 KiB` icon limit), bilingual README drift, and common Markdown formatting issues.

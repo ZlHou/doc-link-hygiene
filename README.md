@@ -16,6 +16,7 @@
   <img src="https://img.shields.io/badge/dependencies-0-1a7f37?style=flat-square" alt="zero dependencies" height="20" />
   <img src="https://img.shields.io/badge/DSH-4%2F4%20versions-0969da?style=flat-square" alt="DSH compatibility" height="20" />
   <img src="https://img.shields.io/badge/platform-Windows%20%7C%20macOS%20%7C%20Linux-57606a?style=flat-square" alt="supported platforms" height="20" />
+  <a href="https://dsh-plugin.org/plugins/zlhou/doc-link-hygiene"><img src="https://dsh-plugin.org/badges/listed.svg" alt="Listed on dsh-plugin.org" height="20" /></a>
 </p>
 
 零依赖、文件系统优先的**只读文档一致性与死链体检**插件 / Agent Skill（有无 Git 均可运行）。自动拦截跨清单版本号漂移、本地相对路径与锚点死链、图片缺失与体积超限（含 DSH `256 KiB` icon 限制）、双语 README 不同步及常见 Markdown 格式陷阱。
