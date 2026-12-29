@@ -53,7 +53,9 @@ function main() {
 	const distTags = Array.isArray(distTagsRaw) ? distTagsRaw[0] : distTagsRaw;
 
 	const testedSet = new Set(state.testedVersions ?? []);
-	const newVersions = allVersions.filter((v) => !testedSet.has(v));
+	const ignoredRaw = state.ignoredVersions ?? {};
+	const ignoredSet = new Set(Array.isArray(ignoredRaw) ? ignoredRaw : Object.keys(ignoredRaw));
+	const newVersions = allVersions.filter((v) => !testedSet.has(v) && !ignoredSet.has(v));
 	if (newVersions.length === 0) {
 		console.log(`No new @deepseek-ai/dsh versions found (total tested: ${testedSet.size}).`);
 		setOutput("status", "noop");
