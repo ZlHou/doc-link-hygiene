@@ -55,7 +55,9 @@
     "0.4.0-alpha.1",
     "0.4.0-alpha.2",
     "0.4.0-alpha.3",
-    "0.4.0-rc.1"
+    "0.4.0-rc.1",
+    "0.4.0-rc.2",
+    "0.4.1-alpha.1"
   ],
   "ignoredVersions": {
     "0.0.1-rc.1": "Upstream install failure: @deepseek-ai/dsh-paths unavailable on npm registry (fixed in 0.0.1-rc.5)",
@@ -63,11 +65,11 @@
     "0.1.6-alpha.1": "Upstream CLI regression in @deepseek-ai/dsh/lib/bin.js:168:23 during plugin add (fixed in 0.1.6-alpha.2)",
     "0.2.3-alpha.1": "Upstream CLI regression in @deepseek-ai/dsh/lib/bin.js:25:33 during plugin add (fixed in 0.2.3-alpha.2)"
   },
-  "totalCount": 56,
-  "passedCount": 56,
+  "totalCount": 58,
+  "passedCount": 58,
   "failedCount": 0,
-  "latest": "0.4.0-rc.1",
-  "next": "0.4.0-rc.1",
-  "alpha": "0.4.0-alpha.3",
-  "lastChecked": "2026-12-29T03:23:48.058Z"
+  "latest": "0.4.0-rc.2",
+  "next": "0.4.0-rc.2",
+  "alpha": "0.4.1-alpha.1",
+  "lastChecked": "2026-12-30T01:45:12.377Z"
 }

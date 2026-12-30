@@ -14,7 +14,7 @@
   <a href="https://github.com/ZlHou/doc-link-hygiene/commits/main"><img src="https://img.shields.io/github/last-commit/ZlHou/doc-link-hygiene?style=flat-square&color=8250df" alt="last commit" height="20" /></a>
   <br />
   <img src="https://img.shields.io/badge/dependencies-0-1a7f37?style=flat-square" alt="zero dependencies" height="20" />
-  <img src="https://img.shields.io/badge/DSH-56%2F56%20versions-0969da?style=flat-square" alt="DSH compatibility" height="20" />
+  <img src="https://img.shields.io/badge/DSH-58%2F58%20versions-0969da?style=flat-square" alt="DSH compatibility" height="20" />
   <img src="https://img.shields.io/badge/platform-Windows%20%7C%20macOS%20%7C%20Linux-57606a?style=flat-square" alt="supported platforms" height="20" />
   <a href="https://dsh-plugin.org/plugins/zlhou/doc-link-hygiene"><img src="https://dsh-plugin.org/badges/listed.svg" alt="Listed on dsh-plugin.org" height="20" /></a>
 </p>
@@ -33,7 +33,7 @@
 | **安全与依赖** | **0 运行时依赖**、无安装期构建脚本、无压缩/混淆代码 |
 | **权限边界（Permissions）** | - DSH / OpenClaw 插件运行时：**无文件读取/写入、无网络请求、无子进程调用、无环境变量读取**，仅注册静态技能说明<br>- 校验脚本 [check_doc_links.py](skills/doc-link-hygiene/scripts/check_doc_links.py)：默认**离线只读**，仅在显式调用时扫描文档与清单；只有传入 `--check-external` 时才会发起外链 HTTP 探测 |
 | **界面截图（Screenshots）** | 本插件为无界面（headless）Skill / 规则插件，不注入自定义 Web UI 面板（顶部图标即插件商店图标，37 KiB ≤ 256 KiB） |
-| **兼容性说明（Compatibility）** | - DSH：已测试 **56 个版本**（最高 `0.4.0-rc.1`），**56 / 56 完全通过**（已忽略 4 个存在上游缺陷的历史预发布版：`0.0.1-rc.1`、`0.0.1-rc.2`、`0.1.6-alpha.1`、`0.2.3-alpha.1`，均已在后续版本修复）<br>- OpenClaw：提供原生 `openclaw.plugin.json` 与 `lib/openclaw.js`（`skills: ["./skills"]`）<br>- 校验脚本：兼容 Windows / Linux / macOS，纯标准库 Python |
+| **兼容性说明（Compatibility）** | - DSH：已测试 **58 个版本**（最高 `0.4.1-alpha.1`），**58 / 58 完全通过**（已忽略 4 个存在上游缺陷的历史预发布版：`0.0.1-rc.1`、`0.0.1-rc.2`、`0.1.6-alpha.1`、`0.2.3-alpha.1`，均已在后续版本修复）<br>- OpenClaw：提供原生 `openclaw.plugin.json` 与 `lib/openclaw.js`（`skills: ["./skills"]`）<br>- 校验脚本：兼容 Windows / Linux / macOS，纯标准库 Python |
 
 ## 安装方式
 

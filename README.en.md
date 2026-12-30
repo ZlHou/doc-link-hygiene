@@ -14,7 +14,7 @@
   <a href="https://github.com/ZlHou/doc-link-hygiene/commits/main"><img src="https://img.shields.io/github/last-commit/ZlHou/doc-link-hygiene?style=flat-square&color=8250df" alt="last commit" height="20" /></a>
   <br />
   <img src="https://img.shields.io/badge/dependencies-0-1a7f37?style=flat-square" alt="zero dependencies" height="20" />
-  <img src="https://img.shields.io/badge/DSH-56%2F56%20versions-0969da?style=flat-square" alt="DSH compatibility" height="20" />
+  <img src="https://img.shields.io/badge/DSH-58%2F58%20versions-0969da?style=flat-square" alt="DSH compatibility" height="20" />
   <img src="https://img.shields.io/badge/platform-Windows%20%7C%20macOS%20%7C%20Linux-57606a?style=flat-square" alt="supported platforms" height="20" />
   <a href="https://dsh-plugin.org/plugins/zlhou/doc-link-hygiene"><img src="https://dsh-plugin.org/badges/listed.svg" alt="Listed on dsh-plugin.org" height="20" /></a>
 </p>
@@ -33,7 +33,7 @@ A zero-dependency, filesystem-first, **read-only documentation consistency and d
 | **Security & dependencies** | **Zero runtime dependencies**, no install-time build scripts, unminified readable code |
 | **Permissions** | - DSH / OpenClaw plugin runtime: **no filesystem reads/writes, no network requests, no subprocesses, and no environment variable reads**; registers static skill instructions only<br>- Checker script [check_doc_links.py](skills/doc-link-hygiene/scripts/check_doc_links.py): **offline & read-only** by default; only performs HTTP requests when `--check-external` is explicitly passed |
 | **Screenshots** | Headless skill/rules bundle with no custom Web UI panels (the plugin marketplace icon is shown above, 37 KiB ≤ 256 KiB) |
-| **Compatibility notes** | - DSH: tested **56 versions** (up to `0.4.0-rc.1`), **56 / 56 passed completely** (4 superseded broken upstream prereleases skipped: `0.0.1-rc.1`, `0.0.1-rc.2`, `0.1.6-alpha.1`, `0.2.3-alpha.1`, all fixed in subsequent releases)<br>- OpenClaw: native `openclaw.plugin.json` manifest + `lib/openclaw.js` (`skills: ["./skills"]`)<br>- Checker script: Windows / Linux / macOS, stdlib-only Python |
+| **Compatibility notes** | - DSH: tested **58 versions** (up to `0.4.1-alpha.1`), **58 / 58 passed completely** (4 superseded broken upstream prereleases skipped: `0.0.1-rc.1`, `0.0.1-rc.2`, `0.1.6-alpha.1`, `0.2.3-alpha.1`, all fixed in subsequent releases)<br>- OpenClaw: native `openclaw.plugin.json` manifest + `lib/openclaw.js` (`skills: ["./skills"]`)<br>- Checker script: Windows / Linux / macOS, stdlib-only Python |
 
 ## Installation
 
